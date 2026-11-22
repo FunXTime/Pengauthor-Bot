@@ -12,7 +12,7 @@
     "shortDescription": "Get a random piece of advice",
     "description": "Get a random piece of advice with respect to reporting and writing. There are two kinds of tips — for reporters and for editors. The two different roles have different tips associated with them. Even if you don't belong to the specific role, you can access its related tips. In addition, the tips suggested use the same lists linked with the daily Tips of the Day.",
     "args": [{
-      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   },
   "pengauthor": {
@@ -20,7 +20,7 @@
     "description": "Get a direct link to the Pengauthor dashboard. This link does not require you to input a password to access the site.",
     "args": [{
       "page": "The dashboard page to directly fetch the link for",
-      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   },
   "dictionary": {
@@ -28,7 +28,7 @@
     "description": "Look up a word or phrase using Wikitionary, a credible online dictionary. This tool also shows synonyms and example usage. Only information of words used in English literature should be obtainable.",
     "args": [{
       "_word": "An English word or phrase to look up",
-      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   },
   "research": {
@@ -39,14 +39,14 @@
       "_source": "The media organization website to search from",
       "range": "Limit results to a specific year or year range (20XX or 20XX-20YY)",
       "sort": "Choose how to sort the search results",
-      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   },
   "ping": {
     "shortDescription": "Test if the bot is responding and get its response latency",
     "description": "Get the execution speed of the Pengauthor Discord bot in milliseconds. To complete this test, the bot will attempt to edit its own message. The time taken to complete the edit operation is given in milliseconds.",
     "args": [{
-      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   },
   "schedule": {
@@ -60,7 +60,19 @@
       "note": "Links the post to a Pengauthor-hosted note; accepts the note URL or the 4-character code; case-sensitive",
       "covered_by": "Sets the author of the post; useful if the author of the post is already known",
       "message": "Appends a custom message to the end of the post schedule; has markdown support",
-      "ephemeral": "Switch the response's visibility between you or and everyone"
+      "ephemeral": "Switch the response's visibility between you and everyone"
+    }]
+  },
+  "note": {
+    "subcommands": ["create", "get", "rename"],
+    "shortDescription": "Create, read, or rename Pengauthor notes",
+    "description": "Offers subcommands to manage notes. Since there are no permission restrictions on this, we believe the Reporting Team will use this responsibly. All changes made to notes will reflect immediately on the Pengauthor dashboard, too!",
+    "args": [{
+      "_title": "(`create`) The title of the note if required",
+      "_text": "(`create`) The text of the note if required; supports markdown; multi-line text is only possible in message commands",
+      "_code": "(`get`, `rename`) The note's current code; autocomplete will search for notes as you type",
+      "_new_code": "(`rename`) Customize the code for an existing note; any length, no spaces",
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   }
 }

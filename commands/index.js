@@ -8,6 +8,7 @@ import unclaim from "./unclaim.js";
 import research from "./research.js";
 import color from "./color.js";
 import assign from "./assign.js";
+import note from "./note.js";
 
 export default [
   help,
@@ -19,5 +20,6 @@ export default [
   unclaim,
   research,
   color,
-  assign
+  assign,
+  note
 ];

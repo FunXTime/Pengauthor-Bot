@@ -1,6 +1,7 @@
 {
   "prefix": "!",
   "guildId": "988437303372439572",
+  "idleVoiceChannelId": "990197298891984996",
   "channels": {
     "news": "988527013524570203"
   },

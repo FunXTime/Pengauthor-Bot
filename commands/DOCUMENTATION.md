@@ -23,6 +23,7 @@ export default {
   // Add this "autocomplete" method if autocompletion is supported
   async execute({ interaction }) {
     // Use the autocompletion implementation and follow this format
+    // Importing sendAutocomplete() from "../lib/utils.js" is required!
     const focused = interaction.options.getFocused(true);
     const options = {
       arg1: { "text": "value" },
