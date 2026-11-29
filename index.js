@@ -21,11 +21,11 @@ for (const command of commands) {
 registerEvents(client);
 
 process.on("unhandledRejection", (error) => {
-  logger.error(error.stack || error.message);
+  logger.error(`Unhandled rejection: ${error.stack || error.message}`);
 });
 
 process.on("uncaughtException", (error) => {
-  logger.error(error.stack || error.message);
+  logger.error(`Uncaught exception: ${error.stack || error.message}`);
 });
 
 client.login(config.token).catch((error) => {
