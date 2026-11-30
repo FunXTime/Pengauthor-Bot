@@ -74,5 +74,30 @@
       "_new_code": "(`rename`) Customize the code for an existing note; any length, no spaces",
       "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
+  },
+  "unclaim": {
+    "shortDescription": "Unclaim one or all of your claimed posts",
+    "description": "Drop a post you have claimed so that another reporter can pick it up. You can specify the post title or its internal ID, or use `All posts` (or `*`) to drop every post you have claimed. The post's schedule message is updated, and the scheduler and editors of the post are notified.",
+    "args": [{
+      "_post": "The title or ID of the claimed post to drop; use \"All posts\" to drop all your claimed posts",
+      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+    }]
+  },
+  "color": {
+    "shortDescription": "Get the color of an army, organization, or department",
+    "description": "Look up the official color used for an army, an organization, or a department in posts. The response shows the color name, its hex code, and a preview swatch. The names are matched exactly, but not case-sensitively. To color an entire post at once, use [the Colorize tool](https://cpa-pengauthor.vercel.app/colorize) on the Pengauthor dashboard instead.",
+    "args": [{
+      "_entity": "The name of the army, organization, or department to get the color of",
+      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+    }]
+  },
+  "assign": {
+    "shortDescription": "For Reporting Heads: Assign a scheduled post to a reporter",
+    "description": "**For Reporting Heads only!** Assigns a scheduled post to a reporter, or clears the existing assignment. The post's schedule message is updated to show who is covering it. With the message command, write the post title followed by the user mention or ID, such as `!assign Post Title @user`.",
+    "args": [{
+      "_post": "The scheduled post to assign; use its title",
+      "user": "The reporter to assign the post to; leave blank to clear the assignment",
+      "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+    }]
   }
 }

@@ -106,7 +106,7 @@ export default {
               `${mentions}\n\n`
             + `${emoji("Success")} **Post${targetedPosts.length === 1 ? "" : "s"} unclaimed!**\n`
             + `You have unclaimed the following posts:\n`
-            + `${targetedPosts.map((post, index) => `${index}. [${post.title}](https://discord.com/channels/${config.guildId}/${config.channels.news}/${post.message_id} "Go to the post's schedule message")`).join("\n")}`
+            + `${targetedPosts.map((post, index) => `${index + 1}. [${post.title}](https://discord.com/channels/${config.guildId}/${config.channels.news}/${post.message_id} "Go to the post's schedule message")`).join("\n")}`
             )
           )
         ],

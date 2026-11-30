@@ -144,7 +144,7 @@ export default {
       covered_by: user?.id || null
     });
 
-    await editScheduleMessage(post.messageId, {
+    await editScheduleMessage(updatedPost.message_id, {
       post: updatedPost,
       client: interaction?.client || message.client
     });

@@ -1,5 +1,6 @@
 import { SlashCommandBuilder, MessageFlags } from "discord.js";
 import { container, text, emoji } from "../lib/components.js";
+import { logger } from "../lib/utils.js";
 
 export default {
   data: new SlashCommandBuilder()

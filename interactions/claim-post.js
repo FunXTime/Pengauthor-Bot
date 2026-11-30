@@ -28,7 +28,8 @@ export default async function claimPost(interaction, args) {
   const channel = await interaction.client.channels.fetch(config.channels.news);
   const message = await channel.messages.fetch(post.message_id);
 
-  await editScheduleMessage(message, {
+  await editScheduleMessage(post.message_id, {
+    client: interaction.client,
     post,
     state: "claimed",
     userId: interaction.user.id
