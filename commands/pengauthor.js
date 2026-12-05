@@ -32,7 +32,7 @@ export default {
   messageCommands: [ "pengauthor", "pa" ],
 
   async execute({ interaction, message }) {
-    const page = interaction.options.getString("page");
+    const page = interaction?.options.getString("page");
     const ephemeral = interaction?.options.getBoolean("ephemeral") ?? false;
 
     let reply = {

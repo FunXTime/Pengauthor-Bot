@@ -21,6 +21,14 @@
     {
       "schedule": "30 0 8 * * *",
       "special": "posts"
+    },
+    {
+      "schedule": "0 0 0,12 * * *",
+      "special": "dead chat"
     }
+  ],
+  "statusList": [
+    "Pengauthor is the way of reporting.",
+    "Keeping reporters on schedule!"
   ]
 }

@@ -15,7 +15,22 @@ export default {
       : interaction.commandName;
     const command = interaction.client.commands.get(commandName);
 
-    if (interaction.isButton()) return await handleInteraction(interaction);
+    if (interaction.isButton()) {
+      try {
+        return await handleInteraction(interaction);
+      } catch (error) {
+        logger.error(error.stack || error.message);
+        const reply = {
+          content: `${emoji("Error")} **Oh no, an unexpected error!** You might want to report this to Fun X Time.`,
+          flags: MessageFlags.Ephemeral
+        };
+        if (
+          interaction.replied || interaction.deferred
+        ) await interaction.followUp(reply).catch(() => {});
+        else await interaction.reply(reply).catch(() => {});
+        return;
+      }
+    }
     else if (interaction.isAutocomplete()) {
       if (command?.autocomplete) await command.autocomplete({ interaction });
       return;

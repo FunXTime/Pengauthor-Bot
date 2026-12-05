@@ -88,7 +88,7 @@ export default {
       || await message.guild.members.fetch(message.author.id);
 
     if (!member.roles.cache.some(
-      (role) => config.reportingHeadsRole.includes(role.id)
+      (role) => role.id === config.reportingHeadsRole
     )) {
       const reply = {
         components: [
@@ -146,7 +146,9 @@ export default {
 
     await editScheduleMessage(updatedPost.message_id, {
       post: updatedPost,
-      client: interaction?.client || message.client
+      client: interaction?.client || message.client,
+      state: user ? "claimed" : "scheduled",
+      userId: user?.id
     });
 
     const reply = {

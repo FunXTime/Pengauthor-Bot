@@ -27,7 +27,7 @@ export default {
 
     const response = await fetch(`https://freedictionaryapi.com/api/v1/entries/en/${encodeURIComponent(word)}`);
 
-    if (!response.ok) {
+    if (!response.ok && response.status !== 404) {
       logger.error(`Dictionary API returned ${response.status} ${response.statusText}`);
       const reply = {
         components: [
@@ -44,7 +44,7 @@ export default {
       if (message) return await message.reply(reply);
     }
 
-    const data = await response.json();
+    const data = response.ok ? await response.json() : {};
 
     if (!data.entries?.length) {
       const reply = {
@@ -86,7 +86,7 @@ export default {
         container(
           text([
             `## ${data.word}`,
-            definitions.join("\n\n"),
+            definitions.join("\n\n").slice(0, 3500),
             `**Synonyms:** ${[...synonyms].map((synonym) => `\`${synonym}\``).join(" ") || "None"}`
           ].join("\n\n"))
         )

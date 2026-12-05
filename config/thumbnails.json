@@ -1,6 +1,6 @@
 {
-  "New Columns": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Announcements/New%20Columns/New%20Columns.png",
-  "New Columns MM": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Announcements/New%20Columns/New%20Columns%20MM.png",
+  "Media Update": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Announcements/Media%20Update/Media%20Update.png",
+  "Media Update MM": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Announcements/Media%20Update/Media%20Update%20MM.png",
 
   "News Report": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/News%20Report/News%20Report.png",
   "News Report MM": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/News%20Report/News%20Report%20MM.png",
@@ -17,6 +17,7 @@
   "War Battle Review": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/War%20Battle%20Review/War%20Battle%20Review.png",
   "Monthly Map Updates LC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/Monthly%20Map%20Updates/Monthly%20Map%20Updates%20LC.png",
   "Monthly Map Updates HW": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/Monthly%20Map%20Updates/Monthly%20Map%20Updates%20HW.png",
+  "Monthly Map Updates CC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/Monthly%20Map%20Updates/Monthly%20Map%20Updates%20CC.png",
   "Top Five Moments": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/Top%20Five%20Moments/Top%20Five%20Moments.png",
   "Top Five Moments MM": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/Top%20Five%20Moments/Top%20Five%20Moments%20MM.png",
   "Top Five Moments LC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/News/Top%20Five%20Moments/Top%20Five%20Moments%20LC.png",
@@ -26,6 +27,7 @@
   "A Leader In Action": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/A%20Leader%20In%20Action/A%20Leader%20In%20Action.png",
   "A Leader In Action LC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/A%20Leader%20In%20Action/A%20Leader%20In%20Action%20LC.png",
   "A Leader In Action HW": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/A%20Leader%20In%20Action/A%20Leader%20In%20Action%20HW.png",
+  "A Leader In Action CC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/A%20Leader%20In%20Action/A%20Leader%20In%20Action%20CC.png",
   "Behind The Scenes": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/Behind%20The%20Scenes/Behind%20The%20Scenes.png",
   "Behind The Scenes MM": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/Behind%20The%20Scenes/Behind%20The%20Scenes%20MM.png",
   "Behind The Scenes LC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/Behind%20The%20Scenes/Behind%20The%20Scenes%20LC.png",
@@ -39,6 +41,7 @@
   "What If": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/What%20If/What%20If.png",
   "What If LC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/What%20If/What%20If%20LC.png",
   "What If HW": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/What%20If/What%20If%20HW.png",
+  "What If CC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/What%20If/What%20If%20CC.png",
   "This Day In History": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/This%20Day%20In%20History/This%20Day%20In%20History.png",
   "This Day In History MM": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/This%20Day%20In%20History/This%20Day%20In%20History%20MM.png",
   "This Day In History LC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Column/This%20Day%20In%20History/This%20Day%20In%20History%20LC.png",
@@ -61,7 +64,9 @@
   "Comic HW": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Op-Ed/Comic/Comic%20HW.png",
   "Comic CC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Op-Ed/Comic/Comic%20CC.png",
   "Characterize That HW": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Op-Ed/Characterize%20That/Characterize%20That%20HW.png",
+  "Characterize That CC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Op-Ed/Characterize%20That/Characterize%20That%20CC.png",
   "Waddle You Think": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Op-Ed/Waddle%20You%20Think/Waddle%20You%20Think.png",
+  "Waddle You Think CC": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Op-Ed/Waddle%20You%20Think/Waddle%20You%20Think%20CC.png",
   "Flag Frenzy": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Op-Ed/Flag%20Frenzy/Flag%20Frenzy.png",
 
   "Community Reacts": "https://cpa-pengauthor.vercel.app/thumbnails/preview/Tournament/Community%20Reacts/Community%20Reacts.png",

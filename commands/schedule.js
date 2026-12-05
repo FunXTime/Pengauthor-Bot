@@ -52,7 +52,7 @@ export default {
     )
     .addBooleanOption((option) => option
       .setName("ephemeral")
-      .setDescription("Optional: Show everybody in this chat that you're scheduling a post")
+      .setDescription("Optional: Hide the response from others in the chat")
       .setRequired(false)
     ),
   messageCommands: [],
@@ -148,7 +148,7 @@ export default {
         container([
           text(
             `### ${emoji("Success")} Post scheduled!\n`
-          + `**[${post.title}](https://discord.com/channels/${config.guildId}/${config.channels.news}/${post.message_id})** has been scheduled.\n`
+          + `**[${post.title}](${message.url})** has been scheduled.\n`
           + `Due: ${timestamp(options.due, "D")}`
           ),
           actionRow(

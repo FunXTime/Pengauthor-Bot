@@ -40,7 +40,7 @@ export default {
       )
       .addBooleanOption((option) => option
         .setName("ephemeral")
-        .setDescription("Show the response only to you")
+        .setDescription("Optional: Hide the response from others in the chat")
       )
     )
     .addSubcommand((subcommand) => subcommand
@@ -54,7 +54,7 @@ export default {
       )
       .addBooleanOption((option) => option
         .setName("ephemeral")
-        .setDescription("Show the response only to you")
+        .setDescription("Optional: Hide the response from others in the chat")
       )
     )
     .addSubcommand((subcommand) => subcommand
@@ -74,7 +74,7 @@ export default {
       )
       .addBooleanOption((option) => option
         .setName("ephemeral")
-        .setDescription("Show the response only to you")
+        .setDescription("Optional: Hide the response from others in the chat")
       )
     ),
   messageCommands: [ "note", "notes", "n" ],

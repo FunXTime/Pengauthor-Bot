@@ -88,7 +88,7 @@ export default {
         await modifyPost(post.id, { covered_by: null });
         post.covered_by = null;
         if (post.message_id) await editScheduleMessage(post.message_id, {
-          client: interaction.client ?? message.client,
+          client: interaction?.client ?? message.client,
           post,
           state: "scheduled"
         });
