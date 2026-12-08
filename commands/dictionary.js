@@ -85,7 +85,7 @@ export default {
       components: [
         container(
           text([
-            `## ${data.word}`,
+            `## ${emoji("Dictionary")} ${data.word}`,
             definitions.join("\n\n").slice(0, 3500),
             `**Synonyms:** ${[...synonyms].map((synonym) => `\`${synonym}\``).join(" ") || "None"}`
           ].join("\n\n"))

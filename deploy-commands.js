@@ -37,6 +37,7 @@ try {
   logger.info("Finished registering slash commands!");
   logger.info(
     `Commands registered: ${registered
+      .filter((c) => c.name !== "launch")
       .map((c) => `\x1b[34m/${c.name}\x1b[0m`)
       .join(", ")}`
   );

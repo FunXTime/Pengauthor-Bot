@@ -42,6 +42,14 @@
       "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   },
+  "thumbnail": {
+    "shortDescription": "Get a generic thumbnail image for a post type",
+    "description": "Look up a thumbnail from the Pengauthor thumbnail library using smart search. Names are matched loosely, and post types like `Army Opening` or `Promotion` also find their matching thumbnail. If more than one thumbnail matches, the closest one is shown along with a suggestion. The response includes a button to download the image. This command only fetches generic thumbnails for certain palettes. It cannot get most thumbnails for tournament posts, or any thumbnail for topic-specific news posts.",
+    "args": [{
+      "_thumbnail": "The name of the thumbnail to get; autocomplete will suggest thumbnails as you type",
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
+    }]
+  },
   "ping": {
     "shortDescription": "Test if the bot is responding and get its response latency",
     "description": "Get the execution speed of the Pengauthor Discord bot in milliseconds. To complete this test, the bot will attempt to edit its own message. The time taken to complete the edit operation is given in milliseconds.",
@@ -98,6 +106,15 @@
       "_post": "The scheduled post to assign; use its title",
       "user": "The reporter to assign the post to; leave blank to clear the assignment",
       "ephemeral": "Slash command only: Switch the response's visibility between you or and everyone"
+    }]
+  },
+  "broadcast": {
+    "shortDescription": "For Reporting Heads: Broadcast a message to reporters and editors",
+    "description": "**For Reporting Heads only!** Sends a message from the Editors to a group of chats. Reporter threads ping their corresponding reporter. With the message command, the target is always all reporter threads, the reporters channel, and the editors channel; just write the message after the command (line breaks are preserved), and attach an image to the same message if you want one shown.",
+    "args": [{
+      "_target": "(Slash command only) Choose between all reporter threads, all reporter threads plus #reporters and #editors, a random reporter thread, or just yourself",
+      "_message": "The text to broadcast; supports markdown",
+      "image": "An image to display below the message; for message commands, attach it to your message instead"
     }]
   }
 }

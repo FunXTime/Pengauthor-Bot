@@ -1,3 +1,7 @@
 {
-  "prefix": "!!"
+  "prefix": "!!",
+  "statusList": [
+    "Greetings, experimentalist.",
+    "Developer be developing!"
+  ]
 }

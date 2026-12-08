@@ -6,9 +6,11 @@ import schedule from "./schedule.js";
 import dictionary from "./dictionary.js";
 import unclaim from "./unclaim.js";
 import research from "./research.js";
+import thumbnail from "./thumbnail.js";
 import color from "./color.js";
 import assign from "./assign.js";
 import note from "./note.js";
+import broadcast from "./broadcast.js";
 
 export default [
   help,
@@ -19,7 +21,9 @@ export default [
   dictionary,
   unclaim,
   research,
+  thumbnail,
   color,
   assign,
-  note
+  note,
+  broadcast
 ];
