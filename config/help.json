@@ -25,7 +25,7 @@
   },
   "dictionary": {
     "shortDescription": "Look up a word from the English language",
-    "description": "Look up a word or phrase using Wikitionary, a credible online dictionary. This tool also shows synonyms and example usage. Only information of words used in English literature should be obtainable.",
+    "description": "Look up a word or phrase using Wiktionary, a credible online dictionary. This tool also shows synonyms and example usage. Only information of words used in English literature should be obtainable.",
     "args": [{
       "_word": "An English word or phrase to look up",
       "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
@@ -114,7 +114,8 @@
     "args": [{
       "_target": "(Slash command only) Choose between all reporter threads, all reporter threads plus #reporters and #editors, a random reporter thread, or just yourself",
       "_message": "The text to broadcast; supports markdown",
-      "image": "An image to display below the message; for message commands, attach it to your message instead"
+      "image": "An image to display below the message; for message commands, attach it to your message instead",
+      "mention-reporter": "(Slash command only) Mention the reporter whose thread receives the broadcast; off by default"
     }]
   }
 }

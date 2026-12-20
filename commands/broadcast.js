@@ -37,9 +37,9 @@ async function getDestinations(target, user) {
   return destinations;
 }
 
-function createBroadcast({ body, ownerId, hasImage, imageName }) {
+function createBroadcast({ body, ownerId, mentionReporter, hasImage, imageName }) {
   const parts = [];
-  if (ownerId) parts.push(text(`-# <@${ownerId}>`));
+  if (mentionReporter && ownerId) parts.push(text(`-# <@${ownerId}>`));
   parts.push(text(`### ${emoji("Broadcast")} Broadcast from the Editors`));
   parts.push(text(body));
   if (hasImage) parts.push(media(`attachment://${imageName}`));
@@ -71,6 +71,11 @@ export default {
       .setName("image")
       .setDescription("Optional: An image to show under the message")
       .setRequired(false)
+    )
+    .addBooleanOption((option) => option
+      .setName("mention-reporter")
+      .setDescription("Optional: Mention the reporter whose thread receives the broadcast")
+      .setRequired(false)
     ),
   messageCommands: [ "broadcast", "broad", "bcast" ],
 
@@ -99,11 +104,13 @@ export default {
     let target;
     let body;
     let attachment = null;
+    let mentionReporter = false;
 
-    if (interaction) {
+        if (interaction) {
       target = interaction.options.getString("target");
       body = interaction.options.getString("message").trim();
       attachment = interaction.options.getAttachment("image");
+      mentionReporter = interaction.options.getBoolean("mention-reporter") ?? false;
     } else {
       target = "all";
       const prefixPattern = new RegExp(
@@ -122,7 +129,7 @@ export default {
     );
     if (body.length > MAX_MESSAGE_LENGTH) return await errorReply(
       "Message too long!",
-      `Broadcasts can be at most ${MAX_MESSAGE_LENGTH} characters long. The message you provided was **${body.length})** characters long! That's a lot.`,
+      `Broadcasts can be at most ${MAX_MESSAGE_LENGTH} characters long. The message you provided was **${body.length}** characters long! That's a lot.`,
       true
     );
     if (attachment && !attachment.contentType?.startsWith("image/")) return await errorReply(
@@ -186,11 +193,16 @@ export default {
         if (channel.isThread?.() && channel.archived) {
           await channel.setArchived(false).catch(() => {});
         }
+        const personalizedBody = body.replaceAll(
+          "{reporter}",
+          destination.ownerId ? `<@${destination.ownerId}>` : ""
+        );
         const sent = await channel.send({
           components: [
             createBroadcast({
-              body,
+              body: personalizedBody,
               ownerId: destination.ownerId,
+              mentionReporter,
               hasImage: Boolean(imageBuffer),
               imageName
             })
