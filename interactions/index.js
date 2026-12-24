@@ -1,6 +1,7 @@
 import { MessageFlags } from "discord.js";
 import claimPost from "./claim-post.js";
 import research from "./research.js";
+import newspaper from "./newspaper.js";
 import { emoji } from "../lib/components.js";
 
 export async function handleInteraction(interaction) {
@@ -18,6 +19,7 @@ export async function handleInteraction(interaction) {
 
   if (customId.startsWith("claim-post:")) return await claimPost(interaction, args);
   if (customId.startsWith("research:")) return await research(interaction);
+  if (customId.startsWith("newspaper:")) return await newspaper(interaction);
 
   return false;
 }

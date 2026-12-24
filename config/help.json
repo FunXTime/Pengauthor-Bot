@@ -23,6 +23,16 @@
       "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
     }]
   },
+  "newspaper": {
+    "subcommands": ["editor", "responses"],
+    "shortDescription": "Open the CPA Newspaper editor or read reader responses",
+    "description": "Tools for the CPA Newspaper. `editor` links to the newspaper editor. `responses` lists what readers submitted to an issue, latest first, optionally limited to one input key.",
+    "args": [{
+      "_issue_id": "(`responses`) The ID of the issue; autocomplete lists issues that have responses",
+      "key": "(`responses`) Only show answers to this input; autocomplete lists the keys used in the chosen issue",
+      "ephemeral": "Slash command only: Switch the response's visibility between you and everyone"
+    }]
+  },
   "dictionary": {
     "shortDescription": "Look up a word from the English language",
     "description": "Look up a word or phrase using Wiktionary, a credible online dictionary. This tool also shows synonyms and example usage. Only information of words used in English literature should be obtainable.",

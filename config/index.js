@@ -36,6 +36,10 @@ const config = {
     url: process.env.SUPABASE_URL,
     secretKey: process.env.SUPABASE_SECRET_KEY
   },
+  newspaperSupabase: {
+    url: process.env.NEWSPAPER_SUPABASE_URL,
+    secretKey: process.env.NEWSPAPER_SUPABASE_SECRET_KEY
+  },
   logTimestamps: process.env.LOG_TIMESTAMPS?.toLowerCase() === "true",
   usingDevOverrides: useDevOverrides,
 };

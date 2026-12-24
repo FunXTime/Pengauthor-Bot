@@ -11,6 +11,7 @@ import color from "./color.js";
 import assign from "./assign.js";
 import note from "./note.js";
 import broadcast from "./broadcast.js";
+import newspaper from "./newspaper.js";
 
 export default [
   help,
@@ -25,5 +26,6 @@ export default [
   color,
   assign,
   note,
-  broadcast
+  broadcast,
+  newspaper
 ];
