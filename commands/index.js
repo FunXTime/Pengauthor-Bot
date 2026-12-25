@@ -12,6 +12,7 @@ import assign from "./assign.js";
 import note from "./note.js";
 import broadcast from "./broadcast.js";
 import newspaper from "./newspaper.js";
+import evaluate from "./eval.js";
 
 export default [
   help,
@@ -27,5 +28,6 @@ export default [
   assign,
   note,
   broadcast,
-  newspaper
+  newspaper,
+  evaluate
 ];
