@@ -75,7 +75,7 @@ export default {
     };
 
     if (userId !== OWNER_ID) return await notice(
-      `${emoji("Error")} **You can't do that!**\nOnly the bot owner can run code.`,
+      `${emoji("Error")} \nYou are not him, bro. Only **Fun X Time** can use this command.`,
       interaction ? MessageFlags.Ephemeral : 0
     );
 
